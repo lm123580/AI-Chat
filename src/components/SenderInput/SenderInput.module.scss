@@ -1,0 +1,11 @@
+.content {
+  position: relative;
+  max-width: 1000px;
+  width: 100%;
+  margin: 10px auto 18px;
+  @media (max-width: 768px) {
+    padding: 15px;
+    box-sizing: border-box;
+    margin: 0;
+  }
+}
